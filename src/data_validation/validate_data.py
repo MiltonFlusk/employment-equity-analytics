@@ -14,8 +14,8 @@ DATA_FILE = (
     / "employment_equity_cleaned.csv"
 )
 
-OUTPUT_DIR = PROJECT_DIR / "output"
-OUTPUT_DIR.mkdir(exist_ok=True)
+OUTPUT_DIR = PROJECT_DIR / "outputs" / "tables"
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # --------------------------------------------------
 # 2. Load dataset
