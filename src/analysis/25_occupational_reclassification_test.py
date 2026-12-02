@@ -1,6 +1,6 @@
 ﻿import pandas as pd
 
-df = pd.read_csv("data/processed/workforce_long.csv")
+df = pd.read_csv("data/interim/workforce_long.csv")
 
 employer_ref = "aa49efde7c5a2d453c9ad70aaf824b8b"
 

@@ -1,6 +1,6 @@
 ﻿import pandas as pd
 
-df = pd.read_csv("data/processed/workforce_long.csv")
+df = pd.read_csv("data/interim/workforce_long.csv")
 
 professional = (
     "Professionally qualified and experienced specialists "

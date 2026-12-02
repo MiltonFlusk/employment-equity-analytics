@@ -1,7 +1,7 @@
 ﻿import pandas as pd
 from pathlib import Path
 
-file_path = Path("data/processed/employment_equity_merged.csv")
+file_path = Path("data/interim/employment_equity_merged.csv")
 
 if not file_path.exists():
     raise FileNotFoundError(f"Dataset not found: {file_path}")

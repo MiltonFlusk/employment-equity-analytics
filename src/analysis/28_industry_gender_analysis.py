@@ -1,7 +1,7 @@
 ﻿import pandas as pd
 
 # Load merged dataset
-df = pd.read_csv("data/processed/employment_equity_merged.csv")
+df = pd.read_csv("data/interim/employment_equity_merged.csv")
 
 # Select the latest reporting year
 df = df[df["submission_year"] == 2024].copy()

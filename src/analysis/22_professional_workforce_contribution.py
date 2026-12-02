@@ -2,7 +2,7 @@
 from pathlib import Path
 
 # Load the processed workforce dataset
-DATA_PATH = Path("data/processed/workforce_long.csv")
+DATA_PATH = Path("data/interim/workforce_long.csv")
 df = pd.read_csv(DATA_PATH)
 
 # Select the professional and mid-management category
