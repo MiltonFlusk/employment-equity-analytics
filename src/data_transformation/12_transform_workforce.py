@@ -6,9 +6,8 @@ from pathlib import Path
 # --------------------------------------------------
 
 RAW_DIR = Path("data/raw")
-PROCESSED_DIR = Path("data/processed")
-
-PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
+INTERIM_DIR = Path("data/interim")
+INTERIM_DIR.mkdir(parents=True, exist_ok=True)
 
 # --------------------------------------------------
 # 2. Load workforce data
@@ -125,7 +124,7 @@ print(workforce.isna().sum())
 # 7. Save processed dataset
 # --------------------------------------------------
 
-output_path = PROCESSED_DIR / "workforce_long.csv"
+output_path = INTERIM_DIR / "workforce_long.csv"
 
 workforce.to_csv(
     output_path,
