@@ -1,0 +1,7 @@
+﻿column,issue,decision,reason,transformation
+employer_name,Missing employer names,Retain missing values,Employer identity remains available through ee_ref.,No imputation.
+industry_sector,Six employers missing classification in 2022,Retain missing values,Industry classification changes between years for some employers.,No forward or backward filling.
+seta_classification,28 employers missing classification in 2013,Retain missing values,Following-year classification does not establish historical classification.,No imputation.
+occupation_level,Temporary category naming inconsistency,Standardise category label,2024 uses Temporary while previous years use Temporary employees.,Map Temporary to Temporary employees in the analytical copy.
+demographic counts,Zero demographic counts,Retain zeros,Zero can represent a valid absence of employees in a demographic group.,No replacement or deletion.
+source data,Preservation of original data,Keep raw files unchanged,Maintain reproducibility and source traceability.,Write all processed outputs separately.

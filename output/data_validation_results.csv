@@ -1,0 +1,13 @@
+Validation Check,Result
+Total records,42000
+Unique employers,500
+Reporting years,12
+Occupational levels,7
+Duplicate business keys,0
+Missing total workforce values,0
+Negative total workforce values,0
+Missing demographic values,0
+Negative demographic values,0
+Demographic total mismatches,0
+Employer-year groups,6000
+Employer-year groups with != 7 records,0

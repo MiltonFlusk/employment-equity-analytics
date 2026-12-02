@@ -1,0 +1,33 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw source data - do not publish
+data/raw/
+
+# Intermediate datasets - generated locally
+data/processed/employer_metadata_long.csv
+data/processed/employment_equity_merged.csv
+data/processed/workforce_long.csv
+
+# Temporary and backup files
+*.tmp
+*.bak
+backup/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
