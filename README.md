@@ -112,5 +112,5 @@ The cleaned dataset passed automated validation using Python and Pandas.
 
 Validation script: src/validate_data.py
 
-Results: output/data_validation_results.csv
+Results: outputs/tables/data_validation_results.csv
 
