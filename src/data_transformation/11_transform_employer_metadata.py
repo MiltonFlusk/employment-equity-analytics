@@ -6,9 +6,8 @@ from pathlib import Path
 # --------------------------------------------------
 
 RAW_DIR = Path("data/raw")
-PROCESSED_DIR = Path("data/processed")
-
-PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
+INTERIM_DIR = Path("data/interim")
+INTERIM_DIR.mkdir(parents=True, exist_ok=True)
 
 # --------------------------------------------------
 # 2. Load original metadata
@@ -103,7 +102,7 @@ print(employer_metadata.isna().sum())
 # 6. Save processed dataset
 # --------------------------------------------------
 
-output_path = PROCESSED_DIR / "employer_metadata_long.csv"
+output_path = INTERIM_DIR / "employer_metadata_long.csv"
 
 employer_metadata.to_csv(
     output_path,

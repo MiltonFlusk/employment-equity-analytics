@@ -5,10 +5,11 @@ from pathlib import Path
 # 1. File locations
 # --------------------------------------------------
 
-PROCESSED_DIR = Path("data/processed")
+INTERIM_DIR = Path("data/interim")
+INTERIM_DIR.mkdir(parents=True, exist_ok=True)
 
-metadata_path = PROCESSED_DIR / "employer_metadata_long.csv"
-workforce_path = PROCESSED_DIR / "workforce_long.csv"
+metadata_path = INTERIM_DIR / "employer_metadata_long.csv"
+workforce_path = INTERIM_DIR / "workforce_long.csv"
 
 # --------------------------------------------------
 # 2. Load processed datasets
@@ -96,7 +97,7 @@ merged = merged.drop(columns=["_merge"])
 # 7. Save merged dataset
 # --------------------------------------------------
 
-output_path = PROCESSED_DIR / "employment_equity_merged.csv"
+output_path = INTERIM_DIR / "employment_equity_merged.csv"
 
 merged.to_csv(
     output_path,
