@@ -5,7 +5,7 @@ from pathlib import Path
 # 1. Load merged dataset
 # --------------------------------------------------
 
-DATA_PATH = Path("data/processed/employment_equity_merged.csv")
+DATA_PATH = Path("data/interim/employment_equity_merged.csv")
 
 df = pd.read_csv(
     DATA_PATH,

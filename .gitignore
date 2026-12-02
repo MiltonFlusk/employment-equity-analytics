@@ -33,3 +33,6 @@ desktop.ini
 *.log
 
 data/processed/employment_equity_cleaned.csv
+
+# Intermediate datasets (generated locally)
+/data/interim/

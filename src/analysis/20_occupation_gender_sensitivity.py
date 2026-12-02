@@ -1,7 +1,7 @@
 ﻿import pandas as pd
 
 df = pd.read_csv(
-    "data/processed/employment_equity_merged.csv",
+    "data/interim/employment_equity_merged.csv",
     dtype={"ee_ref": str}
 )
 

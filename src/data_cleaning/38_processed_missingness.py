@@ -1,6 +1,6 @@
 ﻿import pandas as pd
 
-df = pd.read_csv("data/processed/employment_equity_merged.csv")
+df = pd.read_csv("data/interim/employment_equity_merged.csv")
 
 metadata_columns = [
     "employer_name",

@@ -2,7 +2,7 @@
 from pathlib import Path
 
 # Load processed workforce data
-df = pd.read_csv("data/processed/workforce_long.csv")
+df = pd.read_csv("data/interim/workforce_long.csv")
 
 # KwaZulu-Natal Provincial Department of Education
 employer_ref = "aa49efde7c5a2d453c9ad70aaf824b8b"
