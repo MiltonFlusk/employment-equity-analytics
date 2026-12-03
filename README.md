@@ -74,7 +74,11 @@ Compares female representation across industries and identifies the largest empl
 - Python data preparation scripts.
 - Power BI interactive dashboard.
 - PDF dashboard export.
-- Project documentation.
+## Project Documentation
+
+- [Methodology](documentation/methodology/methodology.md) - Data preparation, transformation, validation and analytical approach.
+- [Data Dictionary](documentation/reference/data_dictionary.md) - Dataset fields, descriptions and data types.
+- [Analytical Findings](documentation/findings/analytical_findings.md) - Key findings, supporting evidence and limitations.
 
 ## 8. Tools & Technologies
 
@@ -110,7 +114,7 @@ The cleaned dataset passed automated validation using Python and Pandas.
 | Employer-year groups | 6,000 |
 | Incorrect employer-year record counts | 0 |
 
-Validation script: src/validate_data.py
+Validation script: `src/data_validation/validate_data.py`
 
-Results: outputs/tables/data_validation_results.csv
+Results: `outputs/tables/data_validation_results.csv`
 
