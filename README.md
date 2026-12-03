@@ -72,14 +72,14 @@ Compares female representation across industries and identifies the largest empl
 
 - Cleaned analytical dataset.
 - Python data preparation scripts.
-- Power BI interactive dashboard.
-- PDF dashboard export.
+- [Power BI interactive dashboard](dashboard/power_bi/Employment_Equity_Analytics_Final.pbix).
+- [PDF dashboard export](dashboard/exports/Employment_Equity_Analytics_Final.pdf).
+
 ## Project Documentation
 
 - [Methodology](documentation/methodology/methodology.md) - Data preparation, transformation, validation and analytical approach.
 - [Data Dictionary](documentation/reference/data_dictionary.md) - Dataset fields, descriptions and data types.
 - [Analytical Findings](documentation/findings/analytical_findings.md) - Key findings, supporting evidence and limitations.
-
 ## 8. Tools & Technologies
 
 - Python
