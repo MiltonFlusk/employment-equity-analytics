@@ -118,3 +118,39 @@ Validation script: `src/data_validation/validate_data.py`
 
 Results: `outputs/tables/data_validation_results.csv`
 
+## Testing and Validation
+
+The project includes a pytest-based integration testing framework for its existing validation scripts.
+
+### Install development dependencies
+
+Activate your virtual environment and install the development requirements:
+
+```powershell
+python -m pip install -r requirements-dev.txt
+```
+
+### Run the test suite
+
+Execute the following command from the project root:
+
+```powershell
+python -m pytest -v -p no:cacheprovider
+```
+
+### Validation coverage
+
+The integration tests execute four standalone validation scripts:
+
+| Validation script | Scenarios |
+|---|---:|
+| `test_weighted_rating.py` | 5 |
+| `test_data_integrity.py` | 4 |
+| `test_error_detection.py` | 5 |
+| `test_cross_screenshot.py` | 7 |
+| **Total** | **21** |
+
+The pytest framework checks script execution, expected success messages, scenario counts, failure counts and the generation of validation reports.
+
+The original standalone validation scripts are preserved independently of the pytest framework.
+
